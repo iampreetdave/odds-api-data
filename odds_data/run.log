@@ -59974,3 +59974,239 @@
 2026-12-26 12:43:35,118 [INFO]   Output            : /home/runner/work/odds-api-data/odds-api-data/odds_data
 2026-12-26 12:43:35,118 [INFO] ============================================================
 2026-12-26 12:43:35,118 [INFO] Total time: 0:00:03.593733
+2026-12-27 12:54:52,808 [INFO] Starting | mode=current | concurrency=10 | rate=5.0/s
+2026-12-27 12:54:52,808 [INFO] Regions: us,us2,uk,eu,au | Markets: h2h,spreads,totals + outrights
+2026-12-27 12:54:52,809 [INFO] Fetching sports list...
+2026-12-27 12:54:52,923 [ERROR] Bad API key.
+2026-12-27 12:54:52,923 [ERROR] Could not fetch sports. Check API key.
+2026-12-27 12:54:52,924 [INFO] Building ML tables...
+2026-12-27 12:54:52,960 [INFO]   Saved 9 rows -> ml/americanfootball_ncaaf/consensus.csv
+2026-12-27 12:54:52,965 [INFO]   Saved 9 rows -> ml/americanfootball_ncaaf/features.csv
+2026-12-27 12:54:52,991 [INFO]   Saved 4 rows -> ml/americanfootball_ufl/consensus.csv
+2026-12-27 12:54:52,995 [INFO]   Saved 4 rows -> ml/americanfootball_ufl/features.csv
+2026-12-27 12:54:53,025 [INFO]   Saved 8 rows -> ml/aussierules_afl/consensus.csv
+2026-12-27 12:54:53,029 [INFO]   Saved 8 rows -> ml/aussierules_afl/features.csv
+2026-12-27 12:54:53,031 [INFO]   Saved 1 rows -> ml/aussierules_afl/labels.csv
+2026-12-27 12:54:53,033 [INFO]   Saved 0 rows -> ml/aussierules_afl/ml_ready.csv
+2026-12-27 12:54:53,033 [INFO]   aussierules_afl: 8 feature rows | 0 labeled
+2026-12-27 12:54:53,055 [INFO]   Saved 5 rows -> ml/baseball_kbo/consensus.csv
+2026-12-27 12:54:53,059 [INFO]   Saved 5 rows -> ml/baseball_kbo/features.csv
+2026-12-27 12:54:53,102 [INFO]   Saved 12 rows -> ml/baseball_milb/consensus.csv
+2026-12-27 12:54:53,106 [INFO]   Saved 12 rows -> ml/baseball_milb/features.csv
+2026-12-27 12:54:53,175 [INFO]   Saved 19 rows -> ml/baseball_mlb/consensus.csv
+2026-12-27 12:54:53,181 [INFO]   Saved 19 rows -> ml/baseball_mlb/features.csv
+2026-12-27 12:54:53,189 [INFO]   Saved 40 rows -> ml/baseball_mlb/labels.csv
+2026-12-27 12:54:53,190 [INFO]   Saved 0 rows -> ml/baseball_mlb/ml_ready.csv
+2026-12-27 12:54:53,190 [INFO]   baseball_mlb: 19 feature rows | 0 labeled
+2026-12-27 12:54:53,212 [INFO]   Saved 4 rows -> ml/baseball_ncaa/consensus.csv
+2026-12-27 12:54:53,216 [INFO]   Saved 4 rows -> ml/baseball_ncaa/features.csv
+2026-12-27 12:54:53,242 [INFO]   Saved 6 rows -> ml/baseball_npb/consensus.csv
+2026-12-27 12:54:53,246 [INFO]   Saved 6 rows -> ml/baseball_npb/features.csv
+2026-12-27 12:54:53,285 [INFO]   Saved 10 rows -> ml/basketball_euroleague/consensus.csv
+2026-12-27 12:54:53,290 [INFO]   Saved 10 rows -> ml/basketball_euroleague/features.csv
+2026-12-27 12:54:53,325 [INFO]   Saved 8 rows -> ml/basketball_nba/consensus.csv
+2026-12-27 12:54:53,329 [INFO]   Saved 8 rows -> ml/basketball_nba/features.csv
+2026-12-27 12:54:53,332 [INFO]   Saved 4 rows -> ml/basketball_nba/labels.csv
+2026-12-27 12:54:53,333 [INFO]   Saved 0 rows -> ml/basketball_nba/ml_ready.csv
+2026-12-27 12:54:53,333 [INFO]   basketball_nba: 8 feature rows | 0 labeled
+2026-12-27 12:54:53,353 [INFO]   Saved 4 rows -> ml/basketball_wnba/consensus.csv
+2026-12-27 12:54:53,357 [INFO]   Saved 4 rows -> ml/basketball_wnba/features.csv
+2026-12-27 12:54:53,488 [INFO]   Saved 52 rows -> ml/boxing_boxing/consensus.csv
+2026-12-27 12:54:53,497 [INFO]   Saved 52 rows -> ml/boxing_boxing/features.csv
+2026-12-27 12:54:53,505 [INFO]   Saved 1 rows -> ml/cricket_international_t20/consensus.csv
+2026-12-27 12:54:53,508 [INFO]   Saved 1 rows -> ml/cricket_international_t20/features.csv
+2026-12-27 12:54:53,523 [INFO]   Saved 4 rows -> ml/cricket_ipl/consensus.csv
+2026-12-27 12:54:53,526 [INFO]   Saved 4 rows -> ml/cricket_ipl/features.csv
+2026-12-27 12:54:53,534 [INFO]   Saved 1 rows -> ml/cricket_odi/consensus.csv
+2026-12-27 12:54:53,538 [INFO]   Saved 1 rows -> ml/cricket_odi/features.csv
+2026-12-27 12:54:53,549 [INFO]   Saved 2 rows -> ml/cricket_psl/consensus.csv
+2026-12-27 12:54:53,552 [INFO]   Saved 2 rows -> ml/cricket_psl/features.csv
+2026-12-27 12:54:53,610 [INFO]   Saved 12 rows -> ml/icehockey_ahl/consensus.csv
+2026-12-27 12:54:53,614 [INFO]   Saved 12 rows -> ml/icehockey_ahl/features.csv
+2026-12-27 12:54:53,624 [INFO]   Saved 1 rows -> ml/icehockey_liiga/consensus.csv
+2026-12-27 12:54:53,627 [INFO]   Saved 1 rows -> ml/icehockey_liiga/features.csv
+2026-12-27 12:54:53,671 [INFO]   Saved 12 rows -> ml/icehockey_nhl/consensus.csv
+2026-12-27 12:54:53,675 [INFO]   Saved 12 rows -> ml/icehockey_nhl/features.csv
+2026-12-27 12:54:53,681 [INFO]   Saved 25 rows -> ml/icehockey_nhl/labels.csv
+2026-12-27 12:54:53,682 [INFO]   Saved 0 rows -> ml/icehockey_nhl/ml_ready.csv
+2026-12-27 12:54:53,682 [INFO]   icehockey_nhl: 12 feature rows | 0 labeled
+2026-12-27 12:54:53,694 [INFO]   Saved 1 rows -> ml/icehockey_sweden_allsvenskan/consensus.csv
+2026-12-27 12:54:53,697 [INFO]   Saved 1 rows -> ml/icehockey_sweden_allsvenskan/features.csv
+2026-12-27 12:54:53,698 [INFO]   Saved 1 rows -> ml/icehockey_sweden_allsvenskan/labels.csv
+2026-12-27 12:54:53,700 [INFO]   Saved 0 rows -> ml/icehockey_sweden_allsvenskan/ml_ready.csv
+2026-12-27 12:54:53,700 [INFO]   icehockey_sweden_allsvenskan: 1 feature rows | 0 labeled
+2026-12-27 12:54:53,708 [INFO]   Saved 1 rows -> ml/icehockey_sweden_hockey_league/consensus.csv
+2026-12-27 12:54:53,711 [INFO]   Saved 1 rows -> ml/icehockey_sweden_hockey_league/features.csv
+2026-12-27 12:54:53,768 [INFO]   Saved 11 rows -> ml/lacrosse_ncaa/consensus.csv
+2026-12-27 12:54:53,772 [INFO]   Saved 11 rows -> ml/lacrosse_ncaa/features.csv
+2026-12-27 12:54:53,943 [INFO]   Saved 63 rows -> ml/mma_mixed_martial_arts/consensus.csv
+2026-12-27 12:54:53,953 [INFO]   Saved 63 rows -> ml/mma_mixed_martial_arts/features.csv
+2026-12-27 12:54:54,009 [INFO]   Saved 15 rows -> ml/rugbyleague_nrl/consensus.csv
+2026-12-27 12:54:54,014 [INFO]   Saved 15 rows -> ml/rugbyleague_nrl/features.csv
+2026-12-27 12:54:54,016 [INFO]   Saved 1 rows -> ml/rugbyleague_nrl/labels.csv
+2026-12-27 12:54:54,017 [INFO]   Saved 0 rows -> ml/rugbyleague_nrl/ml_ready.csv
+2026-12-27 12:54:54,017 [INFO]   rugbyleague_nrl: 15 feature rows | 0 labeled
+2026-12-27 12:54:54,024 [INFO]   Saved 1 rows -> ml/rugbyleague_nrl_state_of_origin/consensus.csv
+2026-12-27 12:54:54,028 [INFO]   Saved 1 rows -> ml/rugbyleague_nrl_state_of_origin/features.csv
+2026-12-27 12:54:54,111 [INFO]   Saved 25 rows -> ml/soccer_argentina_primera_division/consensus.csv
+2026-12-27 12:54:54,117 [INFO]   Saved 25 rows -> ml/soccer_argentina_primera_division/features.csv
+2026-12-27 12:54:54,119 [INFO]   Saved 4 rows -> ml/soccer_argentina_primera_division/labels.csv
+2026-12-27 12:54:54,121 [INFO]   Saved 0 rows -> ml/soccer_argentina_primera_division/ml_ready.csv
+2026-12-27 12:54:54,121 [INFO]   soccer_argentina_primera_division: 25 feature rows | 0 labeled
+2026-12-27 12:54:54,147 [INFO]   Saved 6 rows -> ml/soccer_australia_aleague/consensus.csv
+2026-12-27 12:54:54,150 [INFO]   Saved 6 rows -> ml/soccer_australia_aleague/features.csv
+2026-12-27 12:54:54,196 [INFO]   Saved 12 rows -> ml/soccer_austria_bundesliga/consensus.csv
+2026-12-27 12:54:54,202 [INFO]   Saved 12 rows -> ml/soccer_austria_bundesliga/features.csv
+2026-12-27 12:54:54,282 [INFO]   Saved 22 rows -> ml/soccer_belgium_first_div/consensus.csv
+2026-12-27 12:54:54,287 [INFO]   Saved 22 rows -> ml/soccer_belgium_first_div/features.csv
+2026-12-27 12:54:54,341 [INFO]   Saved 14 rows -> ml/soccer_brazil_campeonato/consensus.csv
+2026-12-27 12:54:54,345 [INFO]   Saved 14 rows -> ml/soccer_brazil_campeonato/features.csv
+2026-12-27 12:54:54,383 [INFO]   Saved 10 rows -> ml/soccer_brazil_serie_b/consensus.csv
+2026-12-27 12:54:54,387 [INFO]   Saved 10 rows -> ml/soccer_brazil_serie_b/features.csv
+2026-12-27 12:54:54,419 [INFO]   Saved 8 rows -> ml/soccer_chile_campeonato/consensus.csv
+2026-12-27 12:54:54,423 [INFO]   Saved 8 rows -> ml/soccer_chile_campeonato/features.csv
+2026-12-27 12:54:54,455 [INFO]   Saved 8 rows -> ml/soccer_china_superleague/consensus.csv
+2026-12-27 12:54:54,458 [INFO]   Saved 8 rows -> ml/soccer_china_superleague/features.csv
+2026-12-27 12:54:54,526 [INFO]   Saved 20 rows -> ml/soccer_conmebol_copa_libertadores/consensus.csv
+2026-12-27 12:54:54,532 [INFO]   Saved 20 rows -> ml/soccer_conmebol_copa_libertadores/features.csv
+2026-12-27 12:54:54,600 [INFO]   Saved 21 rows -> ml/soccer_conmebol_copa_sudamericana/consensus.csv
+2026-12-27 12:54:54,606 [INFO]   Saved 21 rows -> ml/soccer_conmebol_copa_sudamericana/features.csv
+2026-12-27 12:54:54,609 [INFO]   Saved 11 rows -> ml/soccer_conmebol_copa_sudamericana/labels.csv
+2026-12-27 12:54:54,611 [INFO]   Saved 0 rows -> ml/soccer_conmebol_copa_sudamericana/ml_ready.csv
+2026-12-27 12:54:54,611 [INFO]   soccer_conmebol_copa_sudamericana: 21 feature rows | 0 labeled
+2026-12-27 12:54:54,667 [INFO]   Saved 17 rows -> ml/soccer_denmark_superliga/consensus.csv
+2026-12-27 12:54:54,672 [INFO]   Saved 17 rows -> ml/soccer_denmark_superliga/features.csv
+2026-12-27 12:54:54,786 [INFO]   Saved 35 rows -> ml/soccer_efl_champ/consensus.csv
+2026-12-27 12:54:54,793 [INFO]   Saved 35 rows -> ml/soccer_efl_champ/features.csv
+2026-12-27 12:54:54,796 [INFO]   Saved 2 rows -> ml/soccer_efl_champ/labels.csv
+2026-12-27 12:54:54,797 [INFO]   Saved 0 rows -> ml/soccer_efl_champ/ml_ready.csv
+2026-12-27 12:54:54,797 [INFO]   soccer_efl_champ: 35 feature rows | 0 labeled
+2026-12-27 12:54:54,862 [INFO]   Saved 19 rows -> ml/soccer_england_league1/consensus.csv
+2026-12-27 12:54:54,867 [INFO]   Saved 19 rows -> ml/soccer_england_league1/features.csv
+2026-12-27 12:54:54,870 [INFO]   Saved 7 rows -> ml/soccer_england_league1/labels.csv
+2026-12-27 12:54:54,872 [INFO]   Saved 0 rows -> ml/soccer_england_league1/ml_ready.csv
+2026-12-27 12:54:54,872 [INFO]   soccer_england_league1: 19 feature rows | 0 labeled
+2026-12-27 12:54:54,919 [INFO]   Saved 13 rows -> ml/soccer_england_league2/consensus.csv
+2026-12-27 12:54:54,924 [INFO]   Saved 13 rows -> ml/soccer_england_league2/features.csv
+2026-12-27 12:54:54,926 [INFO]   Saved 4 rows -> ml/soccer_england_league2/labels.csv
+2026-12-27 12:54:54,927 [INFO]   Saved 0 rows -> ml/soccer_england_league2/ml_ready.csv
+2026-12-27 12:54:54,927 [INFO]   soccer_england_league2: 13 feature rows | 0 labeled
+2026-12-27 12:54:54,999 [INFO]   Saved 20 rows -> ml/soccer_epl/consensus.csv
+2026-12-27 12:54:55,004 [INFO]   Saved 20 rows -> ml/soccer_epl/features.csv
+2026-12-27 12:54:55,017 [INFO]   Saved 2 rows -> ml/soccer_fa_cup/consensus.csv
+2026-12-27 12:54:55,020 [INFO]   Saved 2 rows -> ml/soccer_fa_cup/features.csv
+2026-12-27 12:54:55,117 [INFO]   Saved 27 rows -> ml/soccer_fifa_world_cup/consensus.csv
+2026-12-27 12:54:55,123 [INFO]   Saved 27 rows -> ml/soccer_fifa_world_cup/features.csv
+2026-12-27 12:54:55,154 [INFO]   Saved 6 rows -> ml/soccer_finland_veikkausliiga/consensus.csv
+2026-12-27 12:54:55,157 [INFO]   Saved 6 rows -> ml/soccer_finland_veikkausliiga/features.csv
+2026-12-27 12:54:55,170 [INFO]   Saved 2 rows -> ml/soccer_france_coupe_de_france/consensus.csv
+2026-12-27 12:54:55,173 [INFO]   Saved 2 rows -> ml/soccer_france_coupe_de_france/features.csv
+2026-12-27 12:54:55,241 [INFO]   Saved 19 rows -> ml/soccer_france_ligue_one/consensus.csv
+2026-12-27 12:54:55,246 [INFO]   Saved 19 rows -> ml/soccer_france_ligue_one/features.csv
+2026-12-27 12:54:55,282 [INFO]   Saved 9 rows -> ml/soccer_france_ligue_two/consensus.csv
+2026-12-27 12:54:55,286 [INFO]   Saved 9 rows -> ml/soccer_france_ligue_two/features.csv
+2026-12-27 12:54:55,351 [INFO]   Saved 18 rows -> ml/soccer_germany_bundesliga/consensus.csv
+2026-12-27 12:54:55,357 [INFO]   Saved 18 rows -> ml/soccer_germany_bundesliga/features.csv
+2026-12-27 12:54:55,393 [INFO]   Saved 9 rows -> ml/soccer_germany_bundesliga2/consensus.csv
+2026-12-27 12:54:55,397 [INFO]   Saved 9 rows -> ml/soccer_germany_bundesliga2/features.csv
+2026-12-27 12:54:55,408 [INFO]   Saved 2 rows -> ml/soccer_germany_dfb_pokal/consensus.csv
+2026-12-27 12:54:55,411 [INFO]   Saved 2 rows -> ml/soccer_germany_dfb_pokal/features.csv
+2026-12-27 12:54:55,450 [INFO]   Saved 10 rows -> ml/soccer_germany_liga3/consensus.csv
+2026-12-27 12:54:55,454 [INFO]   Saved 10 rows -> ml/soccer_germany_liga3/features.csv
+2026-12-27 12:54:55,492 [INFO]   Saved 10 rows -> ml/soccer_greece_super_league/consensus.csv
+2026-12-27 12:54:55,496 [INFO]   Saved 10 rows -> ml/soccer_greece_super_league/features.csv
+2026-12-27 12:54:55,509 [INFO]   Saved 2 rows -> ml/soccer_italy_coppa_italia/consensus.csv
+2026-12-27 12:54:55,512 [INFO]   Saved 2 rows -> ml/soccer_italy_coppa_italia/features.csv
+2026-12-27 12:54:55,584 [INFO]   Saved 20 rows -> ml/soccer_italy_serie_a/consensus.csv
+2026-12-27 12:54:55,590 [INFO]   Saved 20 rows -> ml/soccer_italy_serie_a/features.csv
+2026-12-27 12:54:55,629 [INFO]   Saved 10 rows -> ml/soccer_italy_serie_b/consensus.csv
+2026-12-27 12:54:55,633 [INFO]   Saved 10 rows -> ml/soccer_italy_serie_b/features.csv
+2026-12-27 12:54:55,635 [INFO]   Saved 1 rows -> ml/soccer_italy_serie_b/labels.csv
+2026-12-27 12:54:55,636 [INFO]   Saved 0 rows -> ml/soccer_italy_serie_b/ml_ready.csv
+2026-12-27 12:54:55,636 [INFO]   soccer_italy_serie_b: 10 feature rows | 0 labeled
+2026-12-27 12:54:55,666 [INFO]   Saved 8 rows -> ml/soccer_japan_j_league/consensus.csv
+2026-12-27 12:54:55,669 [INFO]   Saved 8 rows -> ml/soccer_japan_j_league/features.csv
+2026-12-27 12:54:55,706 [INFO]   Saved 10 rows -> ml/soccer_korea_kleague1/consensus.csv
+2026-12-27 12:54:55,710 [INFO]   Saved 10 rows -> ml/soccer_korea_kleague1/features.csv
+2026-12-27 12:54:55,712 [INFO]   Saved 1 rows -> ml/soccer_korea_kleague1/labels.csv
+2026-12-27 12:54:55,713 [INFO]   Saved 0 rows -> ml/soccer_korea_kleague1/ml_ready.csv
+2026-12-27 12:54:55,713 [INFO]   soccer_korea_kleague1: 10 feature rows | 0 labeled
+2026-12-27 12:54:55,736 [INFO]   Saved 5 rows -> ml/soccer_league_of_ireland/consensus.csv
+2026-12-27 12:54:55,740 [INFO]   Saved 5 rows -> ml/soccer_league_of_ireland/features.csv
+2026-12-27 12:54:55,823 [INFO]   Saved 25 rows -> ml/soccer_mexico_ligamx/consensus.csv
+2026-12-27 12:54:55,829 [INFO]   Saved 25 rows -> ml/soccer_mexico_ligamx/features.csv
+2026-12-27 12:54:55,864 [INFO]   Saved 9 rows -> ml/soccer_netherlands_eredivisie/consensus.csv
+2026-12-27 12:54:55,868 [INFO]   Saved 9 rows -> ml/soccer_netherlands_eredivisie/features.csv
+2026-12-27 12:54:55,901 [INFO]   Saved 8 rows -> ml/soccer_norway_eliteserien/consensus.csv
+2026-12-27 12:54:55,905 [INFO]   Saved 8 rows -> ml/soccer_norway_eliteserien/features.csv
+2026-12-27 12:54:55,907 [INFO]   Saved 2 rows -> ml/soccer_norway_eliteserien/labels.csv
+2026-12-27 12:54:55,908 [INFO]   Saved 0 rows -> ml/soccer_norway_eliteserien/ml_ready.csv
+2026-12-27 12:54:55,908 [INFO]   soccer_norway_eliteserien: 8 feature rows | 0 labeled
+2026-12-27 12:54:55,957 [INFO]   Saved 9 rows -> ml/soccer_poland_ekstraklasa/consensus.csv
+2026-12-27 12:54:55,961 [INFO]   Saved 9 rows -> ml/soccer_poland_ekstraklasa/features.csv
+2026-12-27 12:54:55,999 [INFO]   Saved 9 rows -> ml/soccer_portugal_primeira_liga/consensus.csv
+2026-12-27 12:54:56,003 [INFO]   Saved 9 rows -> ml/soccer_portugal_primeira_liga/features.csv
+2026-12-27 12:54:56,005 [INFO]   Saved 1 rows -> ml/soccer_portugal_primeira_liga/labels.csv
+2026-12-27 12:54:56,006 [INFO]   Saved 0 rows -> ml/soccer_portugal_primeira_liga/ml_ready.csv
+2026-12-27 12:54:56,006 [INFO]   soccer_portugal_primeira_liga: 9 feature rows | 0 labeled
+2026-12-27 12:54:56,035 [INFO]   Saved 8 rows -> ml/soccer_russia_premier_league/consensus.csv
+2026-12-27 12:54:56,039 [INFO]   Saved 8 rows -> ml/soccer_russia_premier_league/features.csv
+2026-12-27 12:54:56,051 [INFO]   Saved 2 rows -> ml/soccer_saudi_arabia_pro_league/consensus.csv
+2026-12-27 12:54:56,054 [INFO]   Saved 2 rows -> ml/soccer_saudi_arabia_pro_league/features.csv
+2026-12-27 12:54:56,057 [INFO]   Saved 2 rows -> ml/soccer_saudi_arabia_pro_league/labels.csv
+2026-12-27 12:54:56,058 [INFO]   Saved 0 rows -> ml/soccer_saudi_arabia_pro_league/ml_ready.csv
+2026-12-27 12:54:56,058 [INFO]   soccer_saudi_arabia_pro_league: 2 feature rows | 0 labeled
+2026-12-27 12:54:56,067 [INFO]   Saved 1 rows -> ml/soccer_spain_copa_del_rey/consensus.csv
+2026-12-27 12:54:56,071 [INFO]   Saved 1 rows -> ml/soccer_spain_copa_del_rey/features.csv
+2026-12-27 12:54:56,145 [INFO]   Saved 20 rows -> ml/soccer_spain_la_liga/consensus.csv
+2026-12-27 12:54:56,150 [INFO]   Saved 20 rows -> ml/soccer_spain_la_liga/features.csv
+2026-12-27 12:54:56,194 [INFO]   Saved 11 rows -> ml/soccer_spain_segunda_division/consensus.csv
+2026-12-27 12:54:56,198 [INFO]   Saved 11 rows -> ml/soccer_spain_segunda_division/features.csv
+2026-12-27 12:54:56,223 [INFO]   Saved 6 rows -> ml/soccer_spl/consensus.csv
+2026-12-27 12:54:56,226 [INFO]   Saved 6 rows -> ml/soccer_spl/features.csv
+2026-12-27 12:54:56,259 [INFO]   Saved 8 rows -> ml/soccer_sweden_allsvenskan/consensus.csv
+2026-12-27 12:54:56,263 [INFO]   Saved 8 rows -> ml/soccer_sweden_allsvenskan/features.csv
+2026-12-27 12:54:56,297 [INFO]   Saved 9 rows -> ml/soccer_sweden_superettan/consensus.csv
+2026-12-27 12:54:56,301 [INFO]   Saved 9 rows -> ml/soccer_sweden_superettan/features.csv
+2026-12-27 12:54:56,303 [INFO]   Saved 1 rows -> ml/soccer_sweden_superettan/labels.csv
+2026-12-27 12:54:56,305 [INFO]   Saved 0 rows -> ml/soccer_sweden_superettan/ml_ready.csv
+2026-12-27 12:54:56,305 [INFO]   soccer_sweden_superettan: 9 feature rows | 0 labeled
+2026-12-27 12:54:56,333 [INFO]   Saved 7 rows -> ml/soccer_switzerland_superleague/consensus.csv
+2026-12-27 12:54:56,336 [INFO]   Saved 7 rows -> ml/soccer_switzerland_superleague/features.csv
+2026-12-27 12:54:56,372 [INFO]   Saved 9 rows -> ml/soccer_turkey_super_league/consensus.csv
+2026-12-27 12:54:56,375 [INFO]   Saved 9 rows -> ml/soccer_turkey_super_league/features.csv
+2026-12-27 12:54:56,389 [INFO]   Saved 2 rows -> ml/soccer_uefa_champs_league/consensus.csv
+2026-12-27 12:54:56,392 [INFO]   Saved 2 rows -> ml/soccer_uefa_champs_league/features.csv
+2026-12-27 12:54:56,394 [INFO]   Saved 4 rows -> ml/soccer_uefa_champs_league/labels.csv
+2026-12-27 12:54:56,396 [INFO]   Saved 0 rows -> ml/soccer_uefa_champs_league/ml_ready.csv
+2026-12-27 12:54:56,396 [INFO]   soccer_uefa_champs_league: 2 feature rows | 0 labeled
+2026-12-27 12:54:56,411 [INFO]   Saved 3 rows -> ml/soccer_uefa_europa_conference_league/consensus.csv
+2026-12-27 12:54:56,414 [INFO]   Saved 3 rows -> ml/soccer_uefa_europa_conference_league/features.csv
+2026-12-27 12:54:56,416 [INFO]   Saved 1 rows -> ml/soccer_uefa_europa_conference_league/labels.csv
+2026-12-27 12:54:56,418 [INFO]   Saved 0 rows -> ml/soccer_uefa_europa_conference_league/ml_ready.csv
+2026-12-27 12:54:56,418 [INFO]   soccer_uefa_europa_conference_league: 3 feature rows | 0 labeled
+2026-12-27 12:54:56,433 [INFO]   Saved 3 rows -> ml/soccer_uefa_europa_league/consensus.csv
+2026-12-27 12:54:56,436 [INFO]   Saved 3 rows -> ml/soccer_uefa_europa_league/features.csv
+2026-12-27 12:54:56,438 [INFO]   Saved 1 rows -> ml/soccer_uefa_europa_league/labels.csv
+2026-12-27 12:54:56,439 [INFO]   Saved 0 rows -> ml/soccer_uefa_europa_league/ml_ready.csv
+2026-12-27 12:54:56,439 [INFO]   soccer_uefa_europa_league: 3 feature rows | 0 labeled
+2026-12-27 12:54:56,575 [INFO]   Saved 40 rows -> ml/soccer_usa_mls/consensus.csv
+2026-12-27 12:54:56,582 [INFO]   Saved 40 rows -> ml/soccer_usa_mls/features.csv
+2026-12-27 12:54:56,602 [INFO]   Saved 4 rows -> ml/tennis_atp_barcelona_open/consensus.csv
+2026-12-27 12:54:56,605 [INFO]   Saved 4 rows -> ml/tennis_atp_barcelona_open/features.csv
+2026-12-27 12:54:56,623 [INFO]   Saved 4 rows -> ml/tennis_atp_munich/consensus.csv
+2026-12-27 12:54:56,627 [INFO]   Saved 4 rows -> ml/tennis_atp_munich/features.csv
+2026-12-27 12:54:56,642 [INFO]   Saved 3 rows -> ml/tennis_wta_stuttgart_open/consensus.csv
+2026-12-27 12:54:56,645 [INFO]   Saved 3 rows -> ml/tennis_wta_stuttgart_open/features.csv
+2026-12-27 12:54:56,646 [INFO] 
+============================================================
+2026-12-27 12:54:56,646 [INFO] SUMMARY
+2026-12-27 12:54:56,646 [INFO]   Requests          : 1
+2026-12-27 12:54:56,647 [INFO]   Credits used      : None
+2026-12-27 12:54:56,647 [INFO]   Credits remaining : None
+2026-12-27 12:54:56,647 [INFO]   Checkpoint tasks  : 1,438
+2026-12-27 12:54:56,647 [INFO]   Sports with raw   : 89
+2026-12-27 12:54:56,647 [INFO]   Sports with ML    : 79
+2026-12-27 12:54:56,647 [INFO]   Output            : /home/runner/work/odds-api-data/odds-api-data/odds_data
+2026-12-27 12:54:56,647 [INFO] ============================================================
+2026-12-27 12:54:56,647 [INFO] Total time: 0:00:03.838459
